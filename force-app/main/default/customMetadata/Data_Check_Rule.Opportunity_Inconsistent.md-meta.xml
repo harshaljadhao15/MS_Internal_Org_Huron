@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Opportunity Inconsistent</label>
+    <protected>false</protected>
+    <values>
+        <field>Object_API_Name__c</field>
+        <value xsi:type="xsd:string">Opportunity</value>
+    </values>
+    <values>
+        <field>Rule_Type__c</field>
+        <value xsi:type="xsd:string">Inconsistent</value>
+    </values>
+    <values>
+        <field>Rule_Description__c</field>
+        <value xsi:type="xsd:string">An open stage has a Close Date before today or Forecast Category Closed. Closed Won has Amount of 0 or blank, or Probability other than 100. Closed Lost has Probability other than 0. A closed stage has a Forecast Category other than Closed.</value>
+    </values>
+    <values>
+        <field>Criteria__c</field>
+        <value xsi:type="xsd:string">(StageName NOT IN ('Closed Won','Closed Lost') AND CloseDate &lt; TODAY) OR (StageName NOT IN ('Closed Won','Closed Lost') AND ForecastCategoryName = 'Closed') OR (StageName = 'Closed Won' AND (Amount = null OR Amount = 0 OR Probability = null OR Probability != 100)) OR (StageName = 'Closed Lost' AND (Probability = null OR Probability != 0)) OR (StageName IN ('Closed Won','Closed Lost') AND (ForecastCategoryName = null OR ForecastCategoryName != 'Closed'))</value>
+    </values>
+    <values>
+        <field>Field_API_Names__c</field>
+        <value xsi:type="xsd:string">StageName, CloseDate, ForecastCategoryName, Amount, Probability</value>
+    </values>
+    <values>
+        <field>Is_Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Sort_Order__c</field>
+        <value xsi:type="xsd:double">90.0</value>
+    </values>
+</CustomMetadata>

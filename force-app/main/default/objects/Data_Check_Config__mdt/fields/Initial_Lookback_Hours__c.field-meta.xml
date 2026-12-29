@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Initial_Lookback_Hours__c</fullName>
+    <description>Used only when no completed Data Check Run exists. The first run checks records created or modified within this many hours.</description>
+    <inlineHelpText>Hours to look back on the first run only, when no completed Data Check Run exists. Later runs use Completed At on the latest Passed or Failed run instead.</inlineHelpText>
+    <label>Initial Lookback Hours</label>
+    <precision>6</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

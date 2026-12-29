@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppGlobalOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <callbackUrl>https://login.salesforce.com/services/oauth2/callback</callbackUrl>
+    <certificate>-----BEGIN CERTIFICATE-----
+MIIDGjCCAgKgAwIBAgIQYgbZu3fupKRDepYCcI0gAjANBgkqhkiG9w0BAQsFADAgMR4wHAYDVQQD
+DBVHaXRMYWIgQ0kgTVMgSW50ZXJuYWwwHhcNMjYxMjE4MDY0NTA4WhcNMjgxMjE4MDY1NTA1WjAg
+MR4wHAYDVQQDDBVHaXRMYWIgQ0kgTVMgSW50ZXJuYWwwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAw
+ggEKAoIBAQCqXLEkh1GBuTzNEi69iHCHODc0SPwzi6r5jLfSF6992dZM5po+Qi2vM4+dBR50YZuS
+pqfNX3IDKU5e9lrpdB4RpbONmGly1IUL/+UibIsIa1ELKGfYtRb6rULyXn1iKMId+o8efJHCpq0Q
+2Hg0O+R18hgcYe64UgBQznVuxGoNmrOhfawou9f/Bav8KIVp1J9yySK+DDmPvbyQaBbDwwgvXm+8
+k/uvtfT3iUNHohpnUvUx+/26rNOrcjGKMwX/5ZofoNSVK7xcTiz9VKp8mXPPHi2Tdjp0Fg+AlbOR
+zdRKqWpDmeqypsQ7jyOtHB1sg1InjNYGZ2zhnLldjnI7mc2JAgMBAAGjUDBOMA4GA1UdDwEB/wQE
+AwIFoDAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYBBQUHAwEwHQYDVR0OBBYEFLlXhBgxkIpAyW7R
+DjlASwHKMHYbMA0GCSqGSIb3DQEBCwUAA4IBAQBEnO2ZfOV487xkZ0QuC/nZ5ipOH6F95Dh+E7nj
+K+zpJCYTCCxK7+9lFOTwLNEsbjCW6+q1MYrcmRkwGJTmCnlzRjpGMSHGtplMxd70xH2bMJahF1ik
+uYkBwn4YUC20DjcxF5uyv000tPlWGGsvlu5GV3Q1v5lC0cLa5BZtrQzVsZkSMxdFvEthUAgqglvi
+7ZYEyZQUpsd+s2x573Q/73Nu8BPLY7vcjmeCEl5O6bKNH+N3ssEjXM1nz+kTl7M7xMfFwX9qiZpA
+30GlrhujdaBSML2kZRVdqlpFwYbk94/E9abeFs1B5CkIDRb530Hnlyex5MaMbsNxVYPO6WVv3NEh
+-----END CERTIFICATE-----</certificate>
+    <externalClientApplication>GitLab_CI</externalClientApplication>
+    <isConsumerSecretOptional>false</isConsumerSecretOptional>
+    <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+    <isPkceRequired>false</isPkceRequired>
+    <isSecretRequiredForRefreshToken>true</isSecretRequiredForRefreshToken>
+    <label>GitLab_CI_glbloauth</label>
+    <shouldRotateConsumerKey>false</shouldRotateConsumerKey>
+    <shouldRotateConsumerSecret>false</shouldRotateConsumerSecret>
+</ExtlClntAppGlobalOauthSettings>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppGlobalOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <callbackUrl>http://localhost:8787/callback
+https://www.cursor.com/agents/mcp/oauth/callback
+cursor://anysphere.cursor-mcp/oauth/callback</callbackUrl>
+    <externalClientApplication>Cursor_Salesforce_MCP</externalClientApplication>
+    <isConsumerSecretOptional>true</isConsumerSecretOptional>
+    <isNamedUserJwtEnabled>true</isNamedUserJwtEnabled>
+    <isPkceRequired>true</isPkceRequired>
+    <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+    <label>Cursor_Salesforce_MCP_glbloauth</label>
+</ExtlClntAppGlobalOauthSettings>

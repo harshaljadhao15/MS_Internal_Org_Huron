@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Incident_Sample_Limit__c</fullName>
+    <description>Maximum record Ids named in the ServiceNow incident text for each rule. The Excel report still lists every failing row up to the report row limit.</description>
+    <inlineHelpText>Maximum number of record Ids named in the ServiceNow incident for each rule. The Excel file still lists every failing record up to the report row limit.</inlineHelpText>
+    <label>Incident Sample Limit</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

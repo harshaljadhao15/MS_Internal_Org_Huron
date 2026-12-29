@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Active__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description>When unchecked, the next run skips this rule.</description>
+    <inlineHelpText>Leave checked to include this rule on the next run. Uncheck it to skip the rule without deleting the record.</inlineHelpText>
+    <label>Active</label>
+    <type>Checkbox</type>
+</CustomField>

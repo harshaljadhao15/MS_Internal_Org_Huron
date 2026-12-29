@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppConfigurablePolicies xmlns="http://soap.sforce.com/2006/04/metadata">
+    <externalClientApplication>GitLab_CI</externalClientApplication>
+    <isEnabled>true</isEnabled>
+    <label>GitLab_CI_plcy</label>
+</ExtlClntAppConfigurablePolicies>

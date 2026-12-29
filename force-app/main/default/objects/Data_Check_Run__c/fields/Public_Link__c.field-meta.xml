@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Public_Link__c</fullName>
+    <description>Public URL for the Excel file. Anyone with this link can view the file without a Salesforce user. The agent copies this URL into the ServiceNow incident.</description>
+    <inlineHelpText>Public URL for the Excel file. Anyone with this link can view the file without a Salesforce login. The agent copies this URL into the ServiceNow incident.</inlineHelpText>
+    <label>Public Link</label>
+    <length>1000</length>
+    <required>false</required>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

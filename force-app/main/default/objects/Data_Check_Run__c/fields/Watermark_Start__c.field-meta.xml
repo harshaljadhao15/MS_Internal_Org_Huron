@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Watermark_Start__c</fullName>
+    <description>Records created or last modified on or after this time were in scope for this run.</description>
+    <inlineHelpText>Start of the record window for this run. Only records created or last modified on or after this time were checked.</inlineHelpText>
+    <label>Watermark Start</label>
+    <required>false</required>
+    <type>DateTime</type>
+</CustomField>

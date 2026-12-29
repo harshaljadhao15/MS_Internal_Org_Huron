@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Field_API_Names__c</fullName>
+    <description>Comma-separated fields this rule inspects. Used as context on the report.</description>
+    <inlineHelpText>Comma-separated API names of the fields this rule inspects, such as Phone, BillingCountry. Shown with the rule so a reader knows which fields were checked.</inlineHelpText>
+    <externalId>false</externalId>
+    <label>Field API Names</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

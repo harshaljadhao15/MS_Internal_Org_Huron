@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Incident_Short_Description__c</fullName>
+    <description>ServiceNow short description used when a run finds failures.</description>
+    <inlineHelpText>Short description the agent places on the ServiceNow incident when a run finds failing records.</inlineHelpText>
+    <externalId>false</externalId>
+    <label>Incident Short Description</label>
+    <length>160</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

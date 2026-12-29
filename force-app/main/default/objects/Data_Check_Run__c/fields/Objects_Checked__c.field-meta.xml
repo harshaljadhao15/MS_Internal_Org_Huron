@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Objects_Checked__c</fullName>
+    <description>Object API names evaluated on this run.</description>
+    <inlineHelpText>API names of the objects evaluated on this run. These names come from the active Data Check Rule records.</inlineHelpText>
+    <label>Objects Checked</label>
+    <length>5000</length>
+    <required>false</required>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

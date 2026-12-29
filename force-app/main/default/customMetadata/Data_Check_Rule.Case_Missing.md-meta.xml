@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Case Missing</label>
+    <protected>false</protected>
+    <values>
+        <field>Object_API_Name__c</field>
+        <value xsi:type="xsd:string">Case</value>
+    </values>
+    <values>
+        <field>Rule_Type__c</field>
+        <value xsi:type="xsd:string">Missing</value>
+    </values>
+    <values>
+        <field>Rule_Description__c</field>
+        <value xsi:type="xsd:string">Subject, Status, Priority, or Case Origin is blank. An open case has no Account.</value>
+    </values>
+    <values>
+        <field>Criteria__c</field>
+        <value xsi:type="xsd:string">Subject = null OR Subject = '' OR Status = null OR Status = '' OR Priority = null OR Priority = '' OR Origin = null OR Origin = '' OR (Status != 'Closed' AND AccountId = null)</value>
+    </values>
+    <values>
+        <field>Field_API_Names__c</field>
+        <value xsi:type="xsd:string">Subject, Status, Priority, Origin, AccountId</value>
+    </values>
+    <values>
+        <field>Is_Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Sort_Order__c</field>
+        <value xsi:type="xsd:double">100.0</value>
+    </values>
+</CustomMetadata>

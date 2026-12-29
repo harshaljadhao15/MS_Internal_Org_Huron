@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<McpServerDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Read-only pulse check for the Smarty ZIP integration. The tool calls Smarty through the Named Credential stored in Salesforce and returns whether the integration is live or failed.</description>
+    <masterLabel>Smarty ZIP Pulse</masterLabel>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-SmartyZipPulseCheck</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>SmartyZipPulseCheck</operation>
+        </apiDefinition>
+        <descriptionOverride>Checks whether the Smarty ZIP integration is live. Runs one read-only ZIP lookup in Salesforce through the stored Named Credential. Optional input zipCode is a 5-digit US ZIP and defaults to 10001. Returns integrationName, verdict (live or failed), httpStatus, responseTimeMs, and a short reason. Use this for an hourly health check. Do not use it to change Smarty data.</descriptionOverride>
+        <destructive>false</destructive>
+        <readOnly>true</readOnly>
+        <toolName>checkSmartyZipPulse</toolName>
+        <toolTitle>Check Smarty ZIP Pulse</toolTitle>
+    </tools>
+</McpServerDefinition>

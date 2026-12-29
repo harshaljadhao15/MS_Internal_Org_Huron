@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rule_Type__c</fullName>
+    <description>Missing, Invalid, or Inconsistent. Shown on the report and the ServiceNow incident.</description>
+    <inlineHelpText>Classifies the check as Missing, Invalid, or Inconsistent. This value is written on the Excel report and the ServiceNow incident.</inlineHelpText>
+    <label>Rule Type</label>
+    <required>true</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Missing</fullName>
+                <default>false</default>
+                <label>Missing</label>
+            </value>
+            <value>
+                <fullName>Invalid</fullName>
+                <default>false</default>
+                <label>Invalid</label>
+            </value>
+            <value>
+                <fullName>Inconsistent</fullName>
+                <default>false</default>
+                <label>Inconsistent</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

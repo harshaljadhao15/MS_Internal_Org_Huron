@@ -1,0 +1,44 @@
+stages:
+  - validate
+
+variables:
+  SF_LOGIN_URL: "https://login.salesforce.com"
+  SF_USERNAME: "hjadhao@hcg.com.ms"
+  CURSOR_WEBHOOK_URL: "https://api2.cursor.sh/automations/webhook/6583e617-dcd8-4c7f-a20d-037d05875620"
+
+check_only:
+  stage: validate
+  image: node:22-bookworm
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_PIPELINE_SOURCE == "web"
+  script:
+    - npm install --global @salesforce/cli
+    - test -n "$SF_CONSUMER_KEY"
+    - test -n "$SF_JWT_KEY"
+    - test -n "$CURSOR_WEBHOOK_TOKEN"
+    - |
+      if [ -f "$SF_JWT_KEY" ]; then
+        cp "$SF_JWT_KEY" "$CI_PROJECT_DIR/server.key"
+      else
+        printf '%s\n' "$SF_JWT_KEY" > "$CI_PROJECT_DIR/server.key"
+      fi
+      chmod 600 "$CI_PROJECT_DIR/server.key"
+    - sf org login jwt --client-id "$SF_CONSUMER_KEY" --jwt-key-file "$CI_PROJECT_DIR/server.key" --username "$SF_USERNAME" --instance-url "$SF_LOGIN_URL" --alias ci-org
+    - rm -f "$CI_PROJECT_DIR/server.key"
+    - |
+      set +e
+      sf project deploy start --dry-run --target-org ci-org --manifest manifest/ci-check.xml --wait 30 --json > deploy-report.json
+      echo $? > deploy-exit-code.txt
+      set -e
+    - node scripts/post-deploy-webhook.mjs
+    - exit "$(cat deploy-exit-code.txt)"
+  after_script:
+    - rm -f "$CI_PROJECT_DIR/server.key"
+  artifacts:
+    when: always
+    expire_in: 7 days
+    paths:
+      - deploy-report.json
+      - webhook-payload.json

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Criteria__c</fullName>
+    <description>SOQL WHERE predicate for this object only. The agent AND-combines it with the last-run watermark. Do not include the object name or a WHERE keyword. Long text fields cannot be filtered here; put those in Blank Field API Name.</description>
+    <inlineHelpText>SOQL filter for this object only, without the word WHERE. The agent also applies the last-run date filter. Example: Phone = null. Long text fields cannot be filtered here; use Blank Field API Name.</inlineHelpText>
+    <label>Criteria</label>
+    <length>5000</length>
+    <required>false</required>
+    <type>LongTextArea</type>
+    <visibleLines>6</visibleLines>
+</CustomField>

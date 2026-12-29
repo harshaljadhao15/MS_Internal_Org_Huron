@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rule_Error_Count__c</fullName>
+    <description>Rules that could not be queried, usually because the criteria or object name is invalid.</description>
+    <inlineHelpText>Number of rules the agent could not query, usually because the object API name or the criteria is invalid.</inlineHelpText>
+    <label>Rule Error Count</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

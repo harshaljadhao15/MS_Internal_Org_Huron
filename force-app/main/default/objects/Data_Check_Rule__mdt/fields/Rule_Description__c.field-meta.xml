@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rule_Description__c</fullName>
+    <description>Plain-language statement of the data-quality check. Copied onto the report and the incident.</description>
+    <inlineHelpText>Plain-language statement of the check, such as Name or Phone is blank. The agent reads this text and copies it into the Excel Issue column and the incident.</inlineHelpText>
+    <label>Rule Description</label>
+    <length>1000</length>
+    <required>false</required>
+    <type>LongTextArea</type>
+    <visibleLines>6</visibleLines>
+</CustomField>
